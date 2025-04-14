@@ -139,6 +139,9 @@ Veel elementen zorgt voor veel memory gebruik, iets wat mobiele apparaten weinig
 
 ### Desktop
 
+#### Score 75
+<img width="1458" alt="Screenshot 2025-04-14 at 14 02 16" src="https://github.com/user-attachments/assets/398ab6ed-3e87-4e77-b44f-5424d0434545" />
 
-
-### Verschillen
+#### Verschillen [Mobile](#Mobile) & [Desktop](#Desktop)
+Desktop krijgt een veel hogere score; Het lijkt erop dat de plaatjes voor desktop veel beter ge-optimised zijn
+Ook is er geen unused js & wordt er geen error meer weergeven voor de third-party blocking (js) code.
