@@ -145,3 +145,43 @@ Veel elementen zorgt voor veel memory gebruik, iets wat mobiele apparaten weinig
 #### Verschillen [Mobile](#Mobile) & [Desktop](#Desktop)
 Desktop krijgt een veel hogere score; Het lijkt erop dat de plaatjes voor desktop veel beter ge-optimised zijn
 Ook is er geen unused js & wordt er geen error meer weergeven voor de third-party blocking (js) code.
+
+## PageSpeed Insights
+### Chrome User Experience Report
+N.V.T.
+<img width="995" alt="Screenshot 2025-04-14 at 14 09 29" src="https://github.com/user-attachments/assets/2c9ae3fb-b06f-4fe9-85fe-75edac542965" />
+
+### Verschil PageSpeed Insights vs Ligthouse
+#### PageSpeed Mobile
+<img width="965" alt="Screenshot 2025-04-14 at 14 10 34" src="https://github.com/user-attachments/assets/8cc692b2-bf47-4ef8-8797-13553754601c" />
+
+Groot verschil van 13 punten, de algemene laad tijden zijn ook wat lager over het algemeen, ook is total blocking time veel lager.
+
+LCP is niet veel veranderd.
+
+#### PageSpeed Desktop
+<img width="795" alt="Screenshot 2025-04-14 at 14 14 23" src="https://github.com/user-attachments/assets/4126cb25-2e98-4986-af2d-0a45ba816f0f" />
+
+Hier wordt de performance wat lager geschat, 12 punten lager!
+
+Hier worden beide unused JS & third-party blocking scripts _wel_ weer aangegeven als problemen.
+
+### WebPageTest
+![image](https://github.com/user-attachments/assets/1df7e75f-63da-483a-873d-8917cf675518)
+
+#### Verklaring:
+
+Deze 2 JS bestanden (oranje) render-blocken veel content
+
+<img width="443" alt="Screenshot 2025-04-14 at 14 20 49" src="https://github.com/user-attachments/assets/e87ab841-7fe5-4a93-b534-c5b561b4619d" />
+
+GTM analytics zorgt ervoor dat de content pas laat interactive is
+
+<img width="483" alt="Screenshot 2025-04-14 at 14 22 26" src="https://github.com/user-attachments/assets/17a75cc3-1578-49c4-91c5-6840505a918f" />
+
+Vervolgens is er nog een GTM script dat ervoor zorgt dat de pagina heel laat pas gemarkeerd wordt als compleet
+
+<img width="730" alt="Screenshot 2025-04-14 at 14 23 08" src="https://github.com/user-attachments/assets/c088a993-af60-4434-8b54-2c100e960777" />
+
+Dit cookie script zorgt ervoor dat de start render & first-contentful-paint laat beginnen
+<img width="417" alt="Screenshot 2025-04-14 at 14 24 53" src="https://github.com/user-attachments/assets/28786d7b-14bb-402a-ba0a-436dfb99cb69" />
