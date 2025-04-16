@@ -185,3 +185,10 @@ Vervolgens is er nog een GTM script dat ervoor zorgt dat de pagina heel laat pas
 
 Dit cookie script zorgt ervoor dat de start render & first-contentful-paint laat beginnen
 <img width="417" alt="Screenshot 2025-04-14 at 14 24 53" src="https://github.com/user-attachments/assets/28786d7b-14bb-402a-ba0a-436dfb99cb69" />
+
+## Conclusie (o.b.v. feedback van Jason Wong uit het 2e jaar)
+In vele gevallen zorgen de third-party scripts voor een veel langere laad tijd, met voorname de GTM analytics scritps, zo zie je vaak voorkomen dat de verticale lijnen (blauw en oranje) pas inladen nadat de GTM scripts klaar zijn.
+
+Hiernaast is lighthouse niet de beste optie, in het algemeen is PageSpeed Insights meer accuraat en geeft de correcte fouten terug.
+
+Voor de beste informatie kun je kijken naar WebPageTest, hier zie je stap voor stap hoe de rendering doorloopt.
